@@ -1,0 +1,9 @@
+{
+  "id": "dxseba.directcontrol",
+  "version": "1.0.2",
+  "apiVersion": 9,
+  "assemblies": ["DirectControl.dll"],
+  "entry": "Meitou.DirectControl.DirectControlMod",
+  "gameVersion": ">=0.37.0",
+  "incompatible": ["dxseba.actionrpg"]
+}
