@@ -1,0 +1,349 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Classic keyboard combat"
+msgstr "Классический бой с клавиатуры"
+
+msgid "Turn off for Action RPG mouse controls. Restart Meitou after changing. Shift+V toggles control. Left mouse attacks and right mouse guards in mouse mode."
+msgstr "Выключите управление мышью Action RPG. Перезагрузите Meitou после смены. Shift+V Контроль переключателей. Левая мышь атакует, а правая охраняет в режиме мыши."
+
+msgid "Keys"
+msgstr "Клавиши"
+
+msgid "Use V instead of Shift+V"
+msgstr "Использовать V вместо Shift+V"
+
+msgid "Restart required. Free V in Controls first (Push to Talk). Custom bindings take precedence."
+msgstr "Требуется перезагрузка. Free V in Controls first (Нажмите, чтобы поговорить) Обычные привязки имеют приоритет."
+
+msgid "Attack key"
+msgstr "Клавиша атаки"
+
+msgid "One press, one swing at the enemy you point at (a key name such as E)."
+msgstr "Одно нажатие, одно качание на врага, на которого вы указываете (ключевое имя, такое как E)."
+
+msgid "Block key"
+msgstr "Клавиша блока"
+
+msgid "Hold to guard; tap as a hit lands for a perfect block."
+msgstr "Держитесь, чтобы охранять; нажмите, как хит приземляется для идеального блока."
+
+msgid "Dodge key"
+msgstr "Клавиша уклонения"
+
+msgid "Press as an attack comes in."
+msgstr "Нажмите, когда наступает нападение."
+
+msgid "Cap WASD speed"
+msgstr "Ограничить скорость при движении WASD"
+
+msgid "Keep WASD speed under the character's real top speed (injuries, loads, shackles)."
+msgstr "Держите скорость WASD под реальной максимальной скоростью персонажа (травмы, нагрузки, кандалы)."
+
+msgid "Movement"
+msgstr "Движение"
+
+msgid "WASD speed multiplier"
+msgstr "Умножитель скорости WASD"
+
+msgid "Scales WASD movement speed."
+msgstr "Скорость движения WASD."
+
+msgid "Camera faces character in inventory"
+msgstr "Камера сталкивается с персонажем в инвентаре"
+
+msgid "The camera turns to face your character while its inventory is open (not in combat); "
+msgstr "Камера поворачивается лицом к вашему персонажу, пока его инвентарь открыт (не в бою); "
+
+msgid "off: keep moving with WASD."
+msgstr "Продолжайте двигаться с WASD."
+
+msgid "Character still blocks on their own"
+msgstr "Персонаж блокирует сам по себе"
+
+msgid "In manual combat your character also blocks by itself."
+msgstr "В ручном бою ваш персонаж также блокируется сам по себе."
+
+msgid "Manual combat"
+msgstr "Ручной бой"
+
+msgid "Character still dodges on their own"
+msgstr "Персонаж по-прежнему уклоняется сам по себе"
+
+msgid "In manual combat your character also dodges by itself."
+msgstr "В ручном бою ваш персонаж также уклоняется сам по себе."
+
+msgid "Longest held block (ms)"
+msgstr "Самый длинный блок (мс)"
+
+msgid "A held Block guards this long, then drops."
+msgstr "Держащийся блок охраняет так долго, а потом падает."
+
+msgid "Block cooldown (ms)"
+msgstr "Охлаждение блока (мс)"
+
+msgid "Wait before Block counts again."
+msgstr "Подожди, пока Блок не пересчитает."
+
+msgid "Perfect-block window (ms)"
+msgstr "Идеальное окно (ms)"
+
+msgid "After a Block tap, hits from the front are stopped whatever the skill."
+msgstr "После блокировки удары спереди останавливаются независимо от навыка."
+
+msgid "Perfect-block reward (ms)"
+msgstr "Превосходное вознаграждение (ms)"
+
+msgid "After a perfect block, how long the next press is free (blue glow)."
+msgstr "После идеального блока, как долго следующий пресс свободен (синее свечение)."
+
+msgid "Dodge window (ms)"
+msgstr "Додж-окно (мс)"
+
+msgid "How long a Dodge press is remembered."
+msgstr "Как долго запомнится Dodge Press?"
+
+msgid "Dodge skill bonus"
+msgstr "Бонус мастерства Dodge"
+
+msgid "Dodge skill added for a timed press."
+msgstr "Уловка Dodge добавлена для тайм-пресс."
+
+msgid "Dodge cooldown (ms)"
+msgstr "Dodge cooldown (мс)"
+
+msgid "Extra wait after a dodge."
+msgstr "Подожди, пока не увернешься."
+
+msgid "Attack window (ms)"
+msgstr "Окно атаки (ms)"
+
+msgid "How long an Attack press is remembered."
+msgstr "Как долго запоминается пресс-атака?"
+
+msgid "Attack step-in (ms)"
+msgstr "Атака на входе (ms)"
+
+msgid "Step-in time for an out-of-reach attack."
+msgstr "Приступайте вовремя к атаке вне досягаемости."
+
+msgid "Attack recovery (ms)"
+msgstr "Восстановление атаки (ms)"
+
+msgid "Pause after a swing before the next Attack press counts."
+msgstr "Пауза после качания перед следующей атакой пресса засчитывается."
+
+msgid "Dodge recovery (ms)"
+msgstr "Додж-восстановление (мс)"
+
+msgid "Pause after a dodge before the next Dodge press counts."
+msgstr "Пауза после уворачивания перед следующим Dodge-прессом считается."
+
+msgid "Double-press guard (ms)"
+msgstr "Охрана двойного пресса (мс)"
+
+msgid "Ignore presses closer together than this."
+msgstr "Игнорируйте давление ближе, чем это."
+
+msgid "Crosshair target cone (degrees)"
+msgstr "Конус-мишень для волос (градусы)"
+
+msgid "First and third person: the enemy nearest the crosshair within this cone is the target."
+msgstr "Первое и третье лицо: мишенью является ближайший к этому конусу противник."
+
+msgid "Target name and health bars"
+msgstr "Имя цели и санитарные бары"
+
+msgid "Name and blood / head / chest / stomach bars over the target."
+msgstr "Имя и кровь / голова / грудная клетка / брюки желудка над мишенью."
+
+msgid "Weapon glint"
+msgstr "Оружейный блеск"
+
+msgid "An enemy's weapon glows while it swings at you."
+msgstr "Оружие врага светится, пока оно качается на вас."
+
+msgid "Glint length (ms)"
+msgstr "Длина глинты (мс)"
+
+msgid "How long a swing's glint lasts."
+msgstr "Как долго длится блеск свинга."
+
+msgid "Camera distance"
+msgstr "Расстояние до камеры"
+
+msgid "Third-person camera: distance behind the shoulder."
+msgstr "Камера от третьего лица: расстояние за плечом."
+
+msgid "Third person"
+msgstr "Третий человек"
+
+msgid "Camera height"
+msgstr "Высота камеры"
+
+msgid "Third-person camera: height of the look point over the feet."
+msgstr "Камера от третьего лица: высота точки обзора над ногами."
+
+msgid "Camera side"
+msgstr "Камера сбоку"
+
+msgid "Third-person camera: how far to the side of the character."
+msgstr "Камера от третьего лица: как далеко в сторону персонажа."
+
+msgid "Third-person mouse sensitivity"
+msgstr "Чувствительность мыши от третьего лица"
+
+msgid "Mouse-look speed in the third-person camera."
+msgstr "Скорость мыши в камере от третьего лица."
+
+msgid "Mouse sensitivity"
+msgstr "Чувствительность мыши"
+
+msgid "First-person mouse-look speed."
+msgstr "Скорость первого лица мыши."
+
+msgid "First person"
+msgstr "Первый человек"
+
+msgid "Field of view"
+msgstr "Поле зрения"
+
+msgid "First-person field of view in degrees."
+msgstr "Поле зрения от первого лица в градусах."
+
+msgid "Clipping distance"
+msgstr "Расстояние щелкания"
+
+msgid "Lower shows more of your own body; higher keeps the view clear of it."
+msgstr "Нижний показывает больше вашего собственного тела; высший держит вид ясным от него."
+
+msgid "Clipping distance when down"
+msgstr "Расстояние при спуске"
+
+msgid "First-person clipping while unconscious or ragdolled. Meitou minimum is 0.5."
+msgstr "Вырезка от первого лица, когда он без сознания или в тряпке. Минимум Meitou 0.5."
+
+msgid "Hide your own head"
+msgstr "Спрячь собственную голову"
+
+msgid "Hide your head, hair and headgear in first person."
+msgstr "Спрячьте голову, волосы и головные уборы от первого лица."
+
+msgid "Body is solid from the inside"
+msgstr "Тело твердое изнутри"
+
+msgid "Draw your own body and clothes two-sided in first person."
+msgstr "Нарисуйте свое тело и одежду от первого лица."
+
+msgid "Grass range in first person"
+msgstr "Диапазон травы от первого лица"
+
+msgid "Scales the grass draw range in first person (the original's GrassRangeMult)."
+msgstr "Масштабирует диапазон травы от первого лица (оригинальный GrassRangeMult)."
+
+msgid "Show floors below you in buildings"
+msgstr "Показать этажи ниже вас в зданиях"
+
+msgid "First person: buildings show every storey, not only the viewed floor."
+msgstr "Первый человек: здания показывают каждый этаж, а не только просматриваемый пол."
+
+msgid "Show direction arrows"
+msgstr "Показать направление стрелки"
+
+msgid "Show the mouse direction and the locked attack direction around the crosshair."
+msgstr "Покажите направление мыши и направление заблокированной атаки вокруг перекрестия."
+
+msgid "Combat focus HUD"
+msgstr "Боевой фокус HUD"
+
+msgid "In V mode hide the squad, orders, shortcut, floor and build panels while the view is held."
+msgstr "В режиме V спрячьте отряд, заказы, ярлыки, пол и постройте панели, пока сохраняется вид."
+
+msgid "Eye height"
+msgstr "Высота глаз"
+
+msgid "Raise or lower the eye from the head bone."
+msgstr "Поднять или опустить глаз от кости головы."
+
+msgid "Eye forward"
+msgstr "Глаз вперед"
+
+msgid "Move the eye forward of the head bone."
+msgstr "Переведите глаз вперед кости головы."
+
+msgid "Blood"
+msgstr "кровь"
+
+msgid "Toggle Direct Control"
+msgstr "Прямой контроль Toggle"
+
+msgid "Toggle V mode (Action RPG)"
+msgstr "Режим Toggle V (Action RPG)"
+
+msgid "Cycle speed (Direct Control)"
+msgstr "Скорость цикла (прямой контроль)"
+
+msgid "Control the character under the cursor"
+msgstr "Управляйте персонажем под курсором"
+
+msgid "First-person view"
+msgstr "Вид от первого лица"
+
+msgid "Third-person action camera"
+msgstr "Экшн-камера от третьего лица"
+
+msgid "Swap camera shoulder"
+msgstr "Поменять камеру плечом"
+
+msgid "Toggle sneak (Direct Control)"
+msgstr "Toggle Sneak (Прямой контроль)"
+
+msgid "Manual combat on / off"
+msgstr "Ручная борьба / off"
+
+msgid "Run lock (Action RPG)"
+msgstr "Бег блокировки (Action RPG)"
+
+msgid "Lock attack direction"
+msgstr "Зафиксировать направление атаки"
+
+msgid "Squad follows you (Action RPG)"
+msgstr "Squad Follows You (альбом)"
+
+msgid "Squad moves to the crosshair (Action RPG)"
+msgstr "Squad Moves To The Crosshair (альбом)"
+
+msgid "Select a conscious character you control."
+msgstr "Выберите сознательного персонажа, которым вы управляете."
+
+msgid "Manual combat on"
+msgstr "Ручная борьба на"
+
+msgid "Manual combat off"
+msgstr "Ручное сражение"
+
+msgid "Direct Control is off: your character cannot be controlled."
+msgstr "Прямое управление отключено: ваш персонаж не может контролироваться."
+
+msgid "Take one short step or use manual combat in multiplayer."
+msgstr "Сделайте один короткий шаг или используйте ручной бой в многопользовательском режиме."
+
+msgid "Toggle control of the selected character."
+msgstr "Контроль над выбранным персонажем."
+
+msgid "Direct Control unavailable."
+msgstr "Прямой контроль отсутствует."
+
+msgid "Direct Control off"
+msgstr "Прямой контроль"
+
+msgid "Enable Direct Control first."
+msgstr "Сначала включите прямой контроль."
+
+msgid "Manual on"
+msgstr "Руководство по"
+
+msgid "Manual off"
+msgstr "Ручной режим выкл."

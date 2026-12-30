@@ -11,6 +11,7 @@ public sealed class DirectControlMod : IMod
 {
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         var settings = new ControlSettings();
         ControlCore.Start(context, settings);
         ControlSystem.ServerSettings = settings;
